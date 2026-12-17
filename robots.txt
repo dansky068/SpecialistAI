@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /api.php
+Sitemap: http://student2.primawebovky.cz/sitemap.xml
